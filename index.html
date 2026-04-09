@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voice TODO PRO</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+
+  <h1>🎤 Voice TODO PRO</h1>
+
+  <div class="card">
+    <button id="btnRecord">🎤 Start / Stop</button>
+    <p id="status">Idle</p>
+
+    <textarea id="textBox"></textarea>
+
+    <button id="btnSave">💾 Save Task</button>
+  </div>
+
+  <div class="card">
+    <input id="searchBox" placeholder="🔎 Search TODO..." />
+    <button onclick="exportPDF()">📄 Export PDF</button>
+    <button onclick="exportCSV()">📊 Export Excel</button>
+    <button onclick="toggleHistoryView()">📜 History</button>
+  </div>
+
+  <div class="card" id="todoContainer">
+    <h2>📝 TODO</h2>
+    <div id="todoList"></div>
+  </div>
+
+  <div class="card" id="historyContainer" style="display:none;">
+    <h2>📜 History</h2>
+    <button onclick="toggleHistoryView()">⬅️ Back</button>
+    <div id="historyList"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
